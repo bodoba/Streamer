@@ -20,6 +20,10 @@ source .venv/bin/activate
 pip install -e .
 ```
 
+## Install on Mac
+
+Download the BBStreamer .dmg from the releases folder, mount the image and drag the BBStreamer.app into your applications folder.
+
 ## Configure stations
 
 The client reads its station list from:
