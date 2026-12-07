@@ -1,0 +1,181 @@
+# Default station list shipped with BBStreamer. It is copied to the per-user
+# configuration directory on first start:
+#
+#   ~/Library/Application Support/com.bb-zone.BBStreamer/radio.yaml   (macOS)
+#
+# Add as many stations as you like. "logo" is optional and may be a relative
+# path (resolved against this file) or an absolute path. When it is omitted, the
+# client looks for artwork advertised by the stream itself (icy-logo, then the
+# station website's og:image/icons/favicon).
+#
+# All URLs below are the public MP3 (Icecast) streams of the broadcasters.
+
+stations:
+  # --- Deutschlandradio -----------------------------------------------------
+  - name: Deutschlandfunk
+    url: https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3
+
+  - name: Deutschlandfunk Kultur
+    url: https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3
+
+  - name: Deutschlandfunk Nova
+    url: https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3
+
+  # --- WDR ------------------------------------------------------------------
+  - name: 1LIVE
+    url: https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+
+  - name: 1LIVE diggi
+    url: https://wdr-1live-diggi.icecastssl.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3
+
+  - name: 1LIVE HipHop
+    url: https://wdr-1live-hiphop.icecastssl.wdr.de/wdr/1live/hiphop/mp3/128/stream.mp3
+
+  - name: 1LIVE Plan B
+    url: https://wdr-1live-planb.icecastssl.wdr.de/wdr/1live/planb/mp3/128/stream.mp3
+
+  - name: 1LIVE Specials
+    url: http://wdr-1live-specials.icecast.wdr.de/wdr/1live/specials/mp3/128/stream.mp3
+
+  - name: 1LIVE Neu für den Sektor
+    url: https://wdr-1live-neufuerdensektor.icecastssl.wdr.de/wdr/1live/neufuerdensektor/mp3/128/stream.mp3
+
+  - name: WDR 2 Rheinland
+    url: https://wdr-wdr2-rheinland.icecastssl.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
+
+  - name: WDR 2 Ruhrgebiet
+    url: https://wdr-wdr2-ruhrgebiet.icecastssl.wdr.de/wdr/wdr2/ruhrgebiet/mp3/128/stream.mp3
+
+  - name: WDR 2 Rhein und Ruhr
+    url: https://wdr-wdr2-rheinruhr.icecastssl.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3
+
+  - name: WDR 2 Bergisches Land
+    url: https://wdr-wdr2-bergischesland.icecastssl.wdr.de/wdr/wdr2/bergischesland/mp3/128/stream.mp3
+
+  - name: WDR 2 Münsterland
+    url: https://wdr-wdr2-muensterland.icecastssl.wdr.de/wdr/wdr2/muensterland/mp3/128/stream.mp3
+
+  - name: WDR 2 Ostwestfalen-Lippe
+    url: https://wdr-wdr2-ostwestfalenlippe.icecastssl.wdr.de/wdr/wdr2/ostwestfalenlippe/mp3/128/stream.mp3
+
+  - name: WDR 2 Südwestfalen
+    url: https://wdr-wdr2-suedwestfalen.icecastssl.wdr.de/wdr/wdr2/suedwestfalen/mp3/128/stream.mp3
+
+  - name: WDR 2 Aachen und Region
+    url: https://wdr-wdr2-aachenundregion.icecastssl.wdr.de/wdr/wdr2/aachenundregion/mp3/128/stream.mp3
+
+  - name: WDR 3
+    url: https://wdr-wdr3-live.icecastssl.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
+
+  - name: WDR 3 Klassik
+    url: http://wdr-wdr3-klassik.icecast.wdr.de/wdr/wdr3/klassik/mp3/128/stream.mp3
+
+  - name: WDR 3 Jazz
+    url: http://wdr-wdr3-jazz.icecast.wdr.de/wdr/wdr3/jazz/mp3/128/stream.mp3
+
+  - name: WDR 3 World
+    url: http://wdr-wdr3-world.icecast.wdr.de/wdr/wdr3/world/mp3/128/stream.mp3
+
+  - name: WDR 4 Ruhrgebiet
+    url: https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+
+  - name: WDR 4 Rheinland
+    url: https://icecast.wdr.de/wdr/wdr4/rheinland/mp3/128/stream.mp3
+
+  - name: WDR 4 Rhein und Ruhr
+    url: https://icecast.wdr.de/wdr/wdr4/rheinruhr/mp3/128/stream.mp3
+
+  - name: WDR 4 Münsterland
+    url: https://icecast.wdr.de/wdr/wdr4/muensterland/mp3/128/stream.mp3
+
+  - name: WDR 4 Ostwestfalen-Lippe
+    url: https://icecast.wdr.de/wdr/wdr4/ostwestfalenlippe/mp3/128/stream.mp3
+
+  - name: WDR 4 Südwestfalen
+    url: https://icecast.wdr.de/wdr/wdr4/suedwestfalen/mp3/128/stream.mp3
+
+  - name: WDR 4 Aachen und Region
+    url: https://icecast.wdr.de/wdr/wdr4/aachenundregion/mp3/128/stream.mp3
+
+  - name: WDR 5
+    url: https://wdr-wdr5-live.icecastssl.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
+
+  - name: WDR COSMO
+    url: https://wdr-cosmo-live.icecastssl.wdr.de/wdr/cosmo/live/mp3/128/stream.mp3
+
+  - name: WDR COSMO Afrobeat
+    url: https://wdr-cosmo-afrobeat.icecastssl.wdr.de/wdr/cosmo/afrobeat/mp3/128/stream.mp3
+
+  - name: WDR COSMO Chillout
+    url: https://wdr-cosmo-chillout.icecastssl.wdr.de/wdr/cosmo/chillout/mp3/128/stream.mp3
+
+  - name: WDR COSMO Dance
+    url: https://wdr-cosmo-dance.icecastssl.wdr.de/wdr/cosmo/dance/mp3/128/stream.mp3
+
+  - name: WDR COSMO Konzerte
+    url: https://wdr-cosmo-coslive.icecastssl.wdr.de/wdr/cosmo/coslive/mp3/128/stream.mp3
+
+  - name: WDR COSMO Neu in COSMO
+    url: https://wdr-cosmo-neuincosmo.icecastssl.wdr.de/wdr/cosmo/neuincosmo/mp3/128/stream.mp3
+
+  - name: WDR COSMO Special
+    url: https://wdr-cosmo-special.icecastssl.wdr.de/wdr/cosmo/special/mp3/128/stream.mp3
+
+  - name: WDR COSMO dem:power
+    url: https://wdr-cosmo-trap.icecastssl.wdr.de/wdr/cosmo/trap/mp3/128/stream.mp3
+
+  - name: WDR Event
+    url: https://wdr-wdr-event.icecastssl.wdr.de/wdr/wdr/event/mp3/128/stream.mp3
+
+  # --- rbb ------------------------------------------------------------------
+  - name: radioeins
+    url: https://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/mid
+
+  - name: Fritz
+    url: https://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid
+
+  - name: rbb 88.8
+    url: https://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid
+
+  - name: rbb24 Inforadio
+    url: https://dispatcher.rndfnk.com/rbb/inforadio/live/mp3/mid
+
+  - name: rbbKultur
+    url: https://dispatcher.rndfnk.com/rbb/rbbkultur/live/mp3/high
+
+  - name: Antenne Brandenburg
+    url: https://dispatcher.rndfnk.com/rbb/antennebrandenburg/live/mp3/mid
+
+  - name: Sorbisches Programm
+    url: https://dispatcher.rndfnk.com/rbb/inforadio/sorb/mp3/mid
+
+  # --- BR -------------------------------------------------------------------
+  - name: Bayern 1 Oberbayern
+    url: https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+
+  - name: Bayern 1 Niederbayern/Oberpfalz
+    url: https://dispatcher.rndfnk.com/br/br1/nbopf/mp3/mid
+
+  - name: Bayern 1 Franken
+    url: https://dispatcher.rndfnk.com/br/br1/franken/mp3/mid
+
+  - name: Bayern 1 Mainfranken
+    url: https://dispatcher.rndfnk.com/br/br1/mainfranken/mp3/mid
+
+  - name: Bayern 1 Schwaben
+    url: https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid
+
+  - name: Bayern 2
+    url: https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
+
+  - name: Bayern 3
+    url: https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+
+  - name: BR-Klassik
+    url: https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high
+
+  - name: BR24
+    url: https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+
+  - name: BR Heimat
+    url: https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid
