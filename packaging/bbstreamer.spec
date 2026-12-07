@@ -1,4 +1,22 @@
 # -*- mode: python ; coding: utf-8 -*-
+# *********************************************************************************** #
+#                                                                                     #
+#  Copyright (c) 2026 by Bodo Bauer <bb@bb-zone.com>                                  #
+#                                                                                     #
+#  This program is free software: you can redistribute it and/or modify               #
+#  it under the terms of the GNU General Public License as published by               #
+#  the Free Software Foundation, either version 3 of the License, or                  #
+#  (at your option) any later version.                                                #
+#                                                                                     #
+#  This program is distributed in the hope that it will be useful,                    #
+#  but WITHOUT ANY WARRANTY; without even the implied warranty of                     #
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the                      #
+#  GNU General Public License for more details.                                       #
+#                                                                                     #
+#  You should have received a copy of the GNU General Public License                  #
+#  along with this program.  If not, see <http://www.gnu.org/licenses/>.              #
+# *********************************************************************************** #
+
 """PyInstaller specification for the "BBStreamer.app" bundle.
 
 Build with ``packaging/build_macos.sh`` (or
@@ -32,11 +50,12 @@ analysis = Analysis(  # noqa: F821
     [str(ROOT / "packaging" / "entry_point.py")],
     pathex=[str(SRC)],
     binaries=[],
-    # The default station configuration and the build timestamp travel inside
-    # Contents/Resources.
+    # The default station configuration, the build timestamp and the GPL text
+    # travel inside Contents/Resources.
     datas=[
         (str(ROOT / "radio.example.yaml"), "."),
         (str(BUILD_INFO), "."),
+        (str(ROOT / "License.txt"), "."),
     ],
     hiddenimports=[],
     hookspath=[],

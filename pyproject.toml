@@ -8,6 +8,7 @@ dynamic = ["version"]
 description = "BBStreamer - a small desktop client for MP3 internet radio streams"
 readme = "README.md"
 requires-python = ">=3.9"
+license = {text = "GPL-3.0-or-later"}
 dependencies = [
     "PySide6>=6.5",
     "PyYAML>=6.0",
